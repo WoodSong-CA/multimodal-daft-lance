@@ -1,0 +1,6 @@
+daft[lance,aws,numpy,openai,transformers]>=0.2.27
+lance>=0.20.0
+pandas>=2.0.0
+numpy>=1.24.0
+pillow>=10.0.0
+pyarrow>=14.0.0
